@@ -2,32 +2,126 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
-  }
-}
-
 body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+  font-family: 'Poppins', sans-serif;
+  background-color: #F8FAFC;
+  color: #0F172A;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-primary to-primary-600 text-white font-semibold rounded-xl hover:from-primary-700 hover:to-primary-800 transition-all duration-300 shadow-lg hover:shadow-xl flex items-center justify-center gap-2;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-gradient-to-r from-secondary to-secondary-400 text-white font-semibold rounded-xl hover:from-secondary-600 hover:to-secondary-500 transition-all duration-300 shadow-lg hover:shadow-xl flex items-center justify-center gap-2;
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 border-2 border-primary text-primary font-semibold rounded-xl hover:bg-primary hover:text-white transition-all duration-300 flex items-center justify-center gap-2;
+  }
+
+  .btn-ghost {
+    @apply px-4 py-2 text-slate-600 hover:bg-slate-100 rounded-lg transition-colors flex items-center justify-center gap-2;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-slate-200 hover:shadow-lg transition-shadow;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all bg-white;
+  }
+
+  .sidebar-link {
+    @apply flex items-center gap-3 px-4 py-3 text-slate-600 hover:bg-primary/5 hover:text-primary rounded-xl transition-colors;
+  }
+
+  .sidebar-link-active {
+    @apply flex items-center gap-3 px-4 py-3 bg-gradient-to-r from-primary to-primary-600 text-white rounded-xl shadow-md;
+  }
+
+  .badge {
+    @apply px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-success {
+    @apply bg-green-100 text-green-700;
+  }
+
+  .badge-warning {
+    @apply bg-secondary/10 text-secondary-700;
+  }
+
+  .badge-danger {
+    @apply bg-red-100 text-red-600;
+  }
+
+  .badge-info {
+    @apply bg-primary/10 text-primary;
+  }
+
+  .badge-secondary {
+    @apply bg-slate-100 text-slate-600;
+  }
+
+  .stat-card {
+    @apply card p-6 flex items-center gap-4;
+  }
+
+  .stat-icon {
+    @apply w-14 h-14 rounded-2xl flex items-center justify-center;
+  }
+
+  .table-header {
+    @apply bg-slate-50 text-slate-600 text-sm font-semibold;
+  }
+
+  .table-row {
+    @apply border-b border-slate-100 hover:bg-slate-50/50 transition-colors;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary to-primary-600 bg-clip-text text-transparent;
+  }
+
+  .gradient-text-orange {
+    @apply bg-gradient-to-r from-secondary to-secondary-400 bg-clip-text text-transparent;
+  }
+
+  .project-card {
+    @apply card overflow-hidden hover:shadow-xl transition-all cursor-pointer;
+  }
+
+  .role-badge {
+    @apply px-4 py-2 rounded-xl text-sm font-semibold;
+  }
+
+  .avatar {
+    @apply rounded-full object-cover;
+  }
+
+  .rating-star {
+    @apply w-4 h-4 text-yellow-400 fill-current;
+  }
+
+  .tab-button {
+    @apply px-6 py-3 font-medium text-slate-600 border-b-2 border-transparent hover:text-primary transition-colors;
+  }
+
+  .tab-button-active {
+    @apply px-6 py-3 font-medium text-primary border-b-2 border-primary;
+  }
+
+  .message-bubble {
+    @apply max-w-xs lg:max-w-md px-4 py-3 rounded-2xl;
+  }
+
+  .message-sent {
+    @apply bg-primary text-white rounded-br-md;
+  }
+
+  .message-received {
+    @apply bg-slate-100 text-slate-900 rounded-bl-md;
   }
 }
