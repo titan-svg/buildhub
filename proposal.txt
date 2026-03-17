@@ -4,7 +4,7 @@ I have carefully reviewed your requirements for the Construction Industry Market
 
 I have already built a complete working prototype demonstrating the key features:
 
-LIVE DEMO: [Will be available after Vercel deployment]
+LIVE DEMO: https://buildhub-psi.vercel.app/
 SOURCE CODE: https://github.com/titan-svg/buildhub
 
 KEY FEATURES IMPLEMENTED:
